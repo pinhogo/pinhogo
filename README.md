@@ -18,7 +18,7 @@ Estudante de Engenharia de Software na **PUCRS**, focado em **Desenvolvimento We
 
 ### ✨ Destaque — [assin.art](https://assin.art)
 
-- **Projeto solo individual** idealizado e desenvolvido com uma **equipe de agentes de IA coordenados por mim**.
+- **Projeto individual** idealizado e desenvolvido com uma **equipe de agentes de IA coordenados por mim**.
 - **Documentação do Frontend:** arquitetura, padrões de interface, componentes, contratos de integração e fluxos totalmente documentados para leitura e evolução contínua por humanos e agentes.
 - **Metodologia Ágil:** gestão de ponta a ponta baseada em **SCRUM** e **Kanban** (sprints, backlog priorizado, rastreabilidade de entregas e critérios de aceitação claros).
 
