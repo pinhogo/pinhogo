@@ -2,6 +2,8 @@
 
 Estudante de Engenharia de Software na **PUCRS**, focado em **Desenvolvimento Web Full Stack**, **APIs Backend**, **Orquestração Multiagente** e **Engenharia Assistida por IA**.
 
+🌐 **Site & Projeto Principal:** **[assin.art](https://assin.art)**
+
 ---
 
 ### 🚀 Como Eu Trabalho & Áreas de Atuação
@@ -9,8 +11,16 @@ Estudante de Engenharia de Software na **PUCRS**, focado em **Desenvolvimento We
 - **Orquestração Multiagente & IA:** Experiência na orquestração de múltiplos agentes entre **diferentes modelos e CLIs**, com familiaridade em **Orca IDE**, **MCP (Model Context Protocol)** e desenvolvimento de ferramentas para ecossistemas de agentes (como o **[GitHub Projects for Kiro Crew](https://github.com/pinhogo/kirocrew-github-projects)**).
 - **Código para Humanos e Agentes:** Escrita de **código rastreável, modular e de fácil manutenção e leitura** tanto para pessoas quanto para agentes de IA, sustentado por **documentação** estruturada e arquitetura limpa.
 - **Especificação & Qualidade:** Aplicação de **SDD (Spec-Driven Development)**, **BDD (Behavior-Driven Development)** e testes automatizados para alinhar requisitos, comportamento e entrega contínua.
-- **Fluxo & Gestão Ágil:** Controle e rastreabilidade de tarefas com **Issues** e quadros **Kanban** integrados ao ciclo de desenvolvimento.
+- **Fluxo & Gestão Ágil:** Controle e rastreabilidade de tarefas com **SCRUM**, **Issues** e quadros **Kanban** integrados ao ciclo de desenvolvimento.
 - **Múltiplas Linguagens & Design:** Construção de aplicações web e APIs REST em **TypeScript, React, PHP (Laravel 11), Python, Java e C**, além de **design no Figma** e criação de **scripts para Figma** para automatizar fluxos de UI.
+
+---
+
+### ✨ Destaque — [assin.art](https://assin.art)
+
+- **Projeto solo individual** idealizado e desenvolvido com uma **equipe de agentes de IA coordenados por mim**.
+- **Documentação do Frontend:** arquitetura, padrões de interface, componentes, contratos de integração e fluxos totalmente documentados para leitura e evolução contínua por humanos e agentes.
+- **Metodologia Ágil:** gestão de ponta a ponta baseada em **SCRUM** e **Kanban** (sprints, backlog priorizado, rastreabilidade de entregas e critérios de aceitação claros).
 
 ---
 
@@ -44,12 +54,12 @@ Estudante de Engenharia de Software na **PUCRS**, focado em **Desenvolvimento We
 
 ---
 
-### 📌 Projetos Públicos em Destaque
+### 📌 Projetos em Destaque
 
 | Projeto | Stack | Destaques |
 |---|---|---|
+| **[assin.art](https://assin.art)** | TypeScript, React, PHP / Laravel | Projeto **solo individual** desenvolvido com uma **equipe de agentes de IA coordenados por mim**, com **documentação completa do frontend** e metodologia ágil baseada em **SCRUM e Kanban**. |
 | **[kirocrew-github-projects](https://github.com/pinhogo/kirocrew-github-projects)** | TypeScript, React, Python | App nativo de Kanban e tabela de issues para **GitHub Projects v2** no Kiro Crew, integrado à `gh` CLI, backend Python sem dependências externas com verificação HMAC, além de agente de IA e skill inclusos (`MIT`). |
-| **[assinart_v1-back](https://github.com/pinhogo/assinart_v1-back)** | PHP 8.2, Laravel 11, Sanctum | API RESTful para plataforma link-in-bio com reserva de username, perfis públicos com eager loading, rastreamento atômico de cliques via HTTP 302, documentação de API e testes de feature com PHPUnit. |
 | **[Sprint3](https://github.com/pinhogo/Sprint3)** | TypeScript, Node.js, Express, Prisma, MongoDB | API REST backend para plataforma de filmes desenvolvida no grupo de estudos de Engenharia de Software **AGES (PUCRS)**. |
 | **[TrabalhoFinal](https://github.com/pinhogo/TrabalhoFinal)** | Java, HTML | Projeto final da disciplina de **Projeto e Arquitetura de Software** na PUCRS. |
 | **[graficosUX](https://github.com/pinhogo/graficosUX)** | Python, Jupyter Notebook | Análise exploratória e visualização de dados de pesquisa UX, incluindo visualizador interativo de histórico de prompts de IA. |
